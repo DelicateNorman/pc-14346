@@ -1,0 +1,9 @@
+Irrational example, rectangle, open-bottom channel and 63 staircases verified.
+162 rational forests, four even powers each, including branching and multiple roots.
+Missing the second orientation at a lower opening is detected.
+Physical states 786430
+t   survivors   channels   one    6 pi t times respective probabilities
+16 32720 31397 18251 12.5480 12.0406 6.9992
+32 15929 15625 9076 12.2174 11.9843 6.9612
+64 7915 7840 4581 12.1415 12.0264 7.0272
+128 3909 3886 2253 11.9927 11.9221 6.9121
